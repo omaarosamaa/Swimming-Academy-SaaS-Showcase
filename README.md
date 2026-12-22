@@ -77,7 +77,30 @@ Platform Administration
 
 ## 📸 System Preview
 
-Screenshots coming soon.
+### Academy Dashboard
+![Academy Dashboard](dashboard.png)
+
+### Business Center & Financial Analytics
+![Business Center](business-center.png)
+
+### Branch Management
+![Branch Management](bracnhes.png)
+
+### Swimmer Management
+![Swimmer Management](swimmers.png)
+
+### Payments Management
+![Payments Management](payments.png)
+
+### Arabic Dashboard (RTL)
+![Arabic Dashboard](arabic-dashboard.png)
+
+### Mobile Experience
+
+<p align="center">
+  <img src="mobile-view.png" width="300" alt="Mobile View">
+</p>
+
 
 ## 📈 Project Status
 
